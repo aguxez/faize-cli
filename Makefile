@@ -12,7 +12,7 @@ build: build-unsigned sign
 
 # Build without signing (for CI or cross-compilation)
 build-unsigned:
-	go build $(LDFLAGS) -o $(BINARY_NAME) ./cmd/faize
+	go build $(LDFLAGS) -o $(BINARY_NAME) ./internal/cmd/faize
 
 # Sign with entitlements (macOS only, no-op on other platforms)
 sign:
